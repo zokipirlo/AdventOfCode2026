@@ -28,6 +28,9 @@ repositories {
 dependencies {
     val aocktVersion = "0.4.1"
     val kotestVersion = "6.2.7"
+    val kodventVersion = "0.4.2"
+
+    implementation("io.github.dmitrynekrasov:kodvent:$kodventVersion")
 
     implementation("io.github.jadarma.aockt:aockt-core:$aocktVersion")
     testImplementation("io.github.jadarma.aockt:aockt-test:$aocktVersion")

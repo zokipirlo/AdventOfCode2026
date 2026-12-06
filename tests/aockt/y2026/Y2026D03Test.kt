@@ -2,6 +2,7 @@ package aockt.y2026
 
 import io.github.jadarma.aockt.AdventDay
 import io.github.jadarma.aockt.AdventSpec
+import io.github.jadarma.aockt.ExecMode
 
 @AdventDay(2026, 3, "Foggy Forest")
 class Y2026D03Test : AdventSpec<Y2026D03>({
